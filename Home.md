@@ -3,5 +3,5 @@
 ## Find your device by brand
 _Brands are sorted by alphabetic order_
 
-* [Apple]()
-* [Samsung]()
+* [Apple](https://github.com/MisterGoodDeal/animated-amoled-wallpaper/wiki/Apple)
+* [Samsung](https://github.com/MisterGoodDeal/animated-amoled-wallpaper/wiki/Samsung)
